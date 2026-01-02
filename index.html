@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Inventario de Biblioteca 📚</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>📚 Inventario de Biblioteca</h1>
+
+    <form id="formLibro">
+      <input type="text" id="titulo" placeholder="Título del libro" required>
+      <input type="text" id="autor" placeholder="Autor" required>
+
+      <select id="estado">
+        <option value="Disponible">Disponible</option>
+        <option value="Prestado">Prestado</option>
+      </select>
+
+      <button type="submit">Agregar Libro</button>
+    </form>
+
+    <section class="inventario">
+      <h2>Libros Registrados</h2>
+      <ul id="listaLibros"></ul>
+    </section>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
